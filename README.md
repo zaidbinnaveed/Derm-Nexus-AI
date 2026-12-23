@@ -10,6 +10,10 @@
 
 > **Not a medical device.** This is an academic prototype. Predictions can be wrong and must never replace evaluation by a qualified clinician.
 
+## Trace a prediction
+
+Follow the [dataset loader](src/dataset.py) and [evaluation script](src/evaluate.py) to inspect how images enter the model and how predictions are scored. The [Flask service](app/app.py) exposes inference to the [web interface](docs/frontend-structure.md).
+
 ## Overview
 
 Derm Nexus fine-tunes an ImageNet-pretrained EfficientNet-B3 on HAM10000-style dermoscopy images across seven classes, serves the model behind a Flask endpoint that returns the top-3 class probabilities, and presents the result in a Next.js interface with an optional explanatory chat.
